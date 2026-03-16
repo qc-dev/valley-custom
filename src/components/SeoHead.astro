@@ -1,0 +1,49 @@
+---
+const {
+  title = 'Default Page Title', // 50–60 characters
+  description = 'Default page description for SEO and social sharing.', // 140–160 characters
+  url = 'https://example.com', // Full live page URL
+  image = 'https://example.com/social-image.jpg', // Full image URL, 1200x630px recommended
+  type = 'website',
+  siteName = 'Site Name', // ~30 characters
+} = Astro.props
+---
+
+<!-- Primary Meta -->
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={url} />
+<link rel="sitemap" href="/sitemap-index.xml" />
+
+<!-- Open Graph for Facebook & Instagram -->
+<meta property="og:type" content={type} />
+<meta property="og:url" content={url} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={image} />
+<meta property="og:site_name" content={siteName} />
+
+<script>
+  function loadGA(tagId: string) {
+    // Inject async GA script tag
+    const gaScript = document.createElement('script')
+    gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${tagId}`
+    gaScript.async = true
+    document.head.appendChild(gaScript)
+    // Inject inline GA config script tag
+    const inlineScript = document.createElement('script')
+    inlineScript.text = [
+      'window.dataLayer = window.dataLayer || [];',
+      'function gtag(){dataLayer.push(arguments);}',
+      "gtag('js', new Date());",
+      `gtag('config', '${tagId}');`,
+    ].join('\n')
+    document.head.appendChild(inlineScript)
+  }
+  const tagId = 'G-XXXXXXXXXX' // Replace with your Google Analytics Tag ID
+  loadGA(tagId)
+</script>
+
+<!-- Required for responsive layout and favicon -->
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/svg+xml" href="/favicon.png" />

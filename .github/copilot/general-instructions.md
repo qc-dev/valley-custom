@@ -1,0 +1,4 @@
+- Do not use emojis in the code.
+- Do not use em dashes in copy
+- Reference existing pages when making styling and layout decisions. Do not make up your own styles, if you don't see a pattern existing, ask me before proceeding.
+- Do not use ANY plain css. Only UnoCSS utility classes for styling.

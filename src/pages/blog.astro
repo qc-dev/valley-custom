@@ -1,0 +1,53 @@
+---
+import Layout from '@/layouts/Layout.astro'
+
+const blogPost = {
+  title: 'Example Blog Post Title',
+  description:
+    'This is an example blog post demonstrating the markdown layout and frontmatter structure for your Astro site.',
+  image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&h=800&fit=crop',
+  imageAlt: 'Example blog post hero image',
+  pubDate: '2025-01-15',
+  author: 'Your Name',
+  url: '/posts/example',
+}
+---
+
+<Layout>
+  <div class="min-h-[87vh] py-12 px-4">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-4xl font-bold mb-8">Blog Posts</h1>
+
+      <!-- Blog Preview Card -->
+      <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <a href={blogPost.url} class="block">
+          <img src={blogPost.image} alt={blogPost.imageAlt} class="w-full h-64 object-cover" />
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-sm text-gray-600 mb-3">
+              <span>{blogPost.author}</span>
+              <span>•</span>
+              <time datetime={blogPost.pubDate}>
+                {
+                  new Date(blogPost.pubDate).toLocaleDateString('en-US', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                  })
+                }
+              </time>
+            </div>
+            <h2 class="text-2xl font-bold mb-3 hover:underline transition-all">
+              {blogPost.title}
+            </h2>
+            <p class="text-gray-700 leading-relaxed">
+              {blogPost.description}
+            </p>
+            <div class="mt-4">
+              <span class="font-semibold hover:underline"> Read more → </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</Layout>
