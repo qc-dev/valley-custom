@@ -2,8 +2,124 @@
 import Layout from '@/layouts/Layout.astro'
 ---
 
-<Layout>
-  <div class="flex min-h-[87vh] items-center justify-center">
-    <h1 class="text-4xl font-bold">Contact</h1>
-  </div>
+<Layout title="Contact | Valley Custom" description="Get in touch with Valley Custom.">
+  <!-- Hero - Black -->
+  <section class="py-24 bg-black text-white">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <h1 class="font-serif text-4xl md:text-5xl">Contact</h1>
+      <p class="mt-6 text-gray-400 max-w-xl mx-auto">
+        To schedule an appointment, please contact us via phone or text. You can also reach out to us through Facebook
+        Messenger. We look forward to hearing from you!
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Info - White -->
+  <section class="py-24 bg-white">
+    <div class="mx-auto max-w-2xl px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-center md:text-left">
+        <div>
+          <p class="text-sm tracking-widest uppercase text-gray-400">Phone</p>
+          <a href="tel:4802995950" class="mt-2 block text-2xl font-serif text-black">(480) 299-5950</a>
+        </div>
+        <div>
+          <p class="text-sm tracking-widest uppercase text-gray-400">Email</p>
+          <a href="mailto:Valleycustomaz@gmail.com" class="mt-2 block text-xl font-serif text-black"
+            >Valleycustomaz@gmail.com</a
+          >
+        </div>
+      </div>
+
+      <div class="mt-16 text-center">
+        <p class="text-sm tracking-widest uppercase text-gray-400">Location</p>
+        <p class="mt-2 text-gray-600">22985 E Desert Spoon Dr<br />Queen Creek, Arizona 85142</p>
+      </div>
+
+      <div class="mt-16 flex justify-center gap-8">
+        <a
+          href="https://www.instagram.com/valleycustomaz/"
+          target="_blank"
+          rel="noopener"
+          class="text-sm tracking-widest uppercase border-b border-black pb-1 hover:text-gray-500 transition-colors"
+        >
+          Instagram
+        </a>
+        <a
+          href="https://www.facebook.com/valleycustomaz/"
+          target="_blank"
+          rel="noopener"
+          class="text-sm tracking-widest uppercase border-b border-black pb-1 hover:text-gray-500 transition-colors"
+        >
+          Facebook
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Form - Black -->
+  <section class="py-24 bg-black text-white">
+    <div class="mx-auto max-w-2xl px-6">
+      <h2 class="font-serif text-2xl text-center mb-12">Send a Message</h2>
+      <form class="space-y-8" action="#" method="POST">
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div>
+            <label for="firstName" class="block text-sm tracking-wider uppercase text-gray-400">Name</label>
+            <input
+              type="text"
+              id="firstName"
+              name="firstName"
+              required
+              class="mt-2 block w-full border-0 border-b border-white py-3 text-white placeholder-gray-500 focus:border-gray-400 focus:ring-0 outline-none bg-transparent"
+            />
+          </div>
+          <div>
+            <label for="email" class="block text-sm tracking-wider uppercase text-gray-400">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              class="mt-2 block w-full border-0 border-b border-white py-3 text-white placeholder-gray-500 focus:border-gray-400 focus:ring-0 outline-none bg-transparent"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="phone" class="block text-sm tracking-wider uppercase text-gray-400">Phone</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            class="mt-2 block w-full border-0 border-b border-white py-3 text-white placeholder-gray-500 focus:border-gray-400 focus:ring-0 outline-none bg-transparent"
+          />
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm tracking-wider uppercase text-gray-400">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            class="mt-2 block w-full border-0 border-b border-white py-3 text-white placeholder-gray-500 focus:border-gray-400 focus:ring-0 outline-none bg-transparent resize-none"
+          ></textarea>
+        </div>
+
+        <div class="text-center pt-8">
+          <button
+            type="submit"
+            class="text-sm tracking-widest uppercase border-b border-white pb-1 hover:text-gray-400 transition-colors"
+          >
+            Send Message
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Licenses -->
+  <section class="py-12 bg-white">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <p class="text-sm text-gray-400">ROC#339745, ROC#353785, & #351125</p>
+    </div>
+  </section>
 </Layout>

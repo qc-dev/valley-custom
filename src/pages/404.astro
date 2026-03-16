@@ -2,14 +2,28 @@
 import Layout from '@/layouts/Layout.astro'
 ---
 
-<Layout title="Page Not Found" description="Sorry, the page you are looking for does not exist." showBanner={false}>
-  <section class="relative flex w-full flex-col items-center justify-center overflow-hidden py-56">
-    <h1 class="z-10 mb-4 text-center text-4xl md:text-6xl">404 – Not Found</h1>
-    <a
-      href="/"
-      class="z-10 inline-flex h-[40px] items-center justify-center px-6 text-lg font-semibold transition hover:underline md:text-xl"
-    >
-      Go Back Home
-    </a>
+<Layout title="Page Not Found | Valley Custom AZ" description="Sorry, the page you are looking for does not exist.">
+  <section class="min-h-[70vh] flex items-center justify-center bg-[#f7fafc]">
+    <div class="text-center px-4">
+      <span class="text-9xl font-bold text-[#d69e2e]">404</span>
+      <h1 class="mt-4 font-serif text-3xl font-bold text-[#1a365d] sm:text-4xl">Page Not Found</h1>
+      <p class="mt-4 text-lg text-[#718096] max-w-md mx-auto">
+        Sorry, we couldn't find the page you're looking for. It may have been moved or doesn't exist.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href="/"
+          class="inline-flex items-center justify-center rounded-lg bg-[#1a365d] px-6 py-3 font-semibold text-white transition-all hover:bg-[#0f2744]"
+        >
+          Go Back Home
+        </a>
+        <a
+          href="/contact"
+          class="inline-flex items-center justify-center rounded-lg border-2 border-[#1a365d] px-6 py-3 font-semibold text-[#1a365d] transition-all hover:bg-[#1a365d] hover:text-white"
+        >
+          Contact Us
+        </a>
+      </div>
+    </div>
   </section>
 </Layout>

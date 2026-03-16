@@ -1,5 +1,32 @@
 :root {
-    --font-secondary-heading: "Arapey", serif;
-    --font-heading: "Roboto Condensed", sans-serif;
-    --font-body: "Roboto Condensed", sans-serif;
+    /* Brand Colors - Minimal Black & White */
+    --color-black: #1a1a1a;
+    --color-white: #ffffff;
+    --color-gray: #666666;
+    --color-gray-light: #f5f5f5;
+    
+    /* Fonts */
+    --font-heading: "Libre Baskerville", "Times New Roman", serif;
+    --font-body: "Tenor Sans", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-black);
+    background: var(--color-white);
+}
+
+/* Minimal styling */
+.section-black {
+    background: var(--color-black);
+    color: var(--color-white);
+}
+
+.section-white {
+    background: var(--color-white);
+    color: var(--color-black);
 }

@@ -5,14 +5,13 @@ import SeoHead from '@/components/SeoHead.astro'
 import Nav from '@/components/Nav.astro'
 import Footer from '@/components/Footer.astro'
 
-// Fallback metadata, can be overriden by page
 const {
-  title = 'Your Site Title',
-  description = 'A short description of your website.',
-  url = 'https://your-site.com',
-  image = 'https://your-site.com/your-image.jpg',
+  title = 'Valley Custom | Custom Remodeling Arizona',
+  description = 'Custom home remodeling in Arizona. Kitchens, bathrooms, and more.',
+  url = 'https://valleycustomaz.com',
+  image = '/images/og-image.jpg',
   type = 'website',
-  siteName = 'Your Site Name',
+  siteName = 'Valley Custom',
 } = Astro.props
 ---
 
@@ -22,21 +21,15 @@ const {
     <meta charset="UTF-8" />
     <SeoHead title={title} description={description} url={url} image={image} type={type} siteName={siteName} />
     <meta name="generator" content={Astro.generator} />
-    <!-- Favicons -->
-    <link rel="icon" href="/favicons/favicon.ico" sizes="any" />
-    <link rel="icon" href="/favicons/favicon-16x16.png" type="image/png" sizes="16x16" />
-    <link rel="icon" href="/favicons/favicon-32x32.png" type="image/png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png" />
-    <link rel="manifest" href="/favicons/site.webmanifest" />
-
+    <link rel="icon" href="/images/vc-logo-fb.ico" sizes="any" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Tenor+Sans&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Tenor+Sans&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body class="overflow-x-hidden scroll-smooth">
+  <body class="overflow-x-hidden">
     <TwSizeIndicator client:load />
     <Nav />
     <slot />

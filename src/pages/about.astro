@@ -2,8 +2,70 @@
 import Layout from '@/layouts/Layout.astro'
 ---
 
-<Layout>
-  <div class="flex min-h-[87vh] items-center justify-center">
-    <h1 class="text-4xl font-bold">About</h1>
-  </div>
+<Layout title="About | Valley Custom" description="Learn about Valley Custom and owner Dustin White.">
+  <!-- Hero Section -->
+  <section class="py-24 bg-black text-white text-center">
+    <p class="text-sm tracking-widest uppercase text-gray-400">Our Carpentry Journey</p>
+    <h1 class="mt-4 font-serif text-4xl md:text-5xl">Crafting Excellence</h1>
+  </section>
+
+  <!-- About Section - White -->
+  <section class="py-24 bg-white">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <p class="text-gray-600 leading-relaxed max-w-2xl mx-auto">
+        Valley Custom, a leader in high-end cabinetry and built-ins, offers premium carpentry services tailored to
+        showcase our craftsmanship. With a passion for quality and attention to detail, we aim to create custom woodwork
+        that exceeds expectations.
+      </p>
+    </div>
+  </section>
+
+  <!-- Image -->
+  <section class="bg-white pb-16">
+    <div class="mx-auto max-w-3xl px-6">
+      <img src="/images/project-5.jpg" alt="Valley Custom Work" class="w-full aspect-[3/4] object-cover" />
+    </div>
+  </section>
+
+  <!-- Owner Section - Black -->
+  <section class="py-24 bg-black text-white">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <img src="/images/owner.avif" alt="Dustin White" class="w-full aspect-[3/4] object-cover" />
+        <div class="text-center md:text-left">
+          <h2 class="font-serif text-3xl md:text-4xl">Dustin White</h2>
+          <p class="mt-2 text-sm tracking-widest uppercase text-gray-400">Owner & Operator</p>
+          <p class="mt-8 text-gray-300 leading-relaxed">
+            Dustin has been in the woodworking industry for over 25 years. While an apprentice with larger construction
+            companies he worked his way up to a foreman position where he developed and honed his skills. Eventually
+            starting Valley Custom after 15 years, he branched off doing high-end cabinetry design and building for the
+            Phoenix Area.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Licenses - White -->
+  <section class="py-16 bg-white">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <p class="text-sm text-gray-500">ROC#339745, ROC#353785, & #351125</p>
+    </div>
+  </section>
+
+  <!-- Contact CTA - White -->
+  <section class="py-24 bg-white">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <h2 class="font-serif text-3xl text-black">Work With Us</h2>
+      <p class="mt-6 text-gray-600">
+        We invite you to explore our previous work and see the quality and creativity we bring to every project.
+      </p>
+      <a
+        href="/contact"
+        class="inline-block mt-8 text-sm tracking-widest uppercase border-b border-black pb-1 hover:text-gray-500 transition-colors"
+      >
+        Schedule a Free Consultation
+      </a>
+    </div>
+  </section>
 </Layout>
