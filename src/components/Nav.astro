@@ -18,13 +18,13 @@ const navLinks = [
       style="height: 150px;"
     >
       <!-- Logo -->
-      <a href="/" class="flex items-center">
+      <a href="/" class="flex items-start">
         <img
           id="nav-logo"
-          src="/images/vc-logo.avif"
+          src="/images/vc-logo-fb.jpg"
           alt="Valley Custom"
           class="transition-all duration-300"
-          style="height: 200px; width: 200px; object-fit: contain;"
+          style="height: 150px; width: 150px; object-fit: contain;"
         />
       </a>
 
@@ -145,11 +145,11 @@ const navLinks = [
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
       navContainer?.setAttribute('style', 'height: 80px;')
-      navLogo?.setAttribute('style', 'height: 120px; width: 120px; object-fit: contain;')
+      navLogo?.setAttribute('style', 'height: 80px; width: 80px; object-fit: contain;')
       navSpacer?.setAttribute('style', 'height: 80px;')
     } else {
       navContainer?.setAttribute('style', 'height: 150px;')
-      navLogo?.setAttribute('style', 'height: 200px; width: 200px; object-fit: contain;')
+      navLogo?.setAttribute('style', 'height: 150px; width: 150px; object-fit: contain;')
       navSpacer?.setAttribute('style', 'height: 120px;')
     }
   })
